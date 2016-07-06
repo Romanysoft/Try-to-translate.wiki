@@ -5,9 +5,9 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 [Try to translate 3.22](https://romanysoft.github.io/Try-to-translate/versionsl#) - 2016-07-06
 
-[Upgrade] BS Engine update
-[Bug] Fix crash on startup. 
-[Bug] Fix maximize event being emitted before window is maximized.
+* [Upgrade] BS Engine update
+* [Bug] Fix crash on startup. 
+* [Bug] Fix maximize event being emitted before window is maximized.
 
 
 ---
