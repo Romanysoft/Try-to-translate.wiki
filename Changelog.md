@@ -1,5 +1,12 @@
 Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
 
+---
+
+[Try to translate 3.36](https://romanysoft.github.io/Try-to-translate/versionsl#) - 2017-02-03
+
+**== Major change ==**
+* Some plugins upgrade to the lastest version.
+* NativeEngine upgrade 
 
 ---
 
